@@ -9,6 +9,7 @@
   --dark: #1b1b1b;
   --mouseX: 100%;
 }
+
 div {
   color: rgba(255, 255, 255, 0.5);
   position: fixed;
